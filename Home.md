@@ -19,3 +19,7 @@ Welcome to the codebattle wiki!
 * Clojure
 * Elixir (phoenixframework.org)
 * JS (React, Redux)
+
+Структура:
+
+TODO
