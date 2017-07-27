@@ -1,0 +1,1 @@
+[Как учавствовать](https://github.com/hexlet-codebattle/codebattle/blob/master/CONTRIBUTING.md)
