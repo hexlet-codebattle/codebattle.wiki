@@ -1,4 +1,4 @@
-Welcome to the codebattle wiki!
+# Welcome to the Codebattle wiki!
 
 Кодбатл это игра с открытым исходным кодом, которая разрабатывается сообществом хекслета.
 
@@ -8,20 +8,20 @@ Welcome to the codebattle wiki!
 приглашаю вас поучаствовать в развитии проекта. В кодбатле много различных направлений по
 разработке и в каждый из них нужны руки.
 
-Общение: https://hexlet-ru.slack.com/messages/C09FRNPC4/
+**Общение: [Slack Channel](https://hexlet-ru.slack.com/messages/C09FRNPC4/)**
 
-Направления:
+## Направления:
 
 * Задачи для игр
 * Сайт (фронтенд и бекенд)
 * Экстеншен для хрома
 
-Технологии:
+## Технологии:
 
 * Clojure
 * Elixir (phoenixframework.org)
 * JS (React, Redux)
 
-Структура:
+## Структура:
 
 TODO
