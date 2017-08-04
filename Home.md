@@ -21,6 +21,7 @@
 * Clojure
 * Elixir (phoenixframework.org)
 * JS (React, Redux)
+
 [подробнее здесь](https://github.com/hexlet-codebattle/codebattle/wiki/Технологии)
 
 ## Структура:
