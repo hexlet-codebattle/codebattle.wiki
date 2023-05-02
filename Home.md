@@ -8,7 +8,7 @@
 приглашаю вас поучаствовать в развитии проекта. В кодбатле много различных направлений по
 разработке и в каждый из них нужны руки.
 
-**Общение: [Slack Channel](https://hexlet-ru.slack.com/messages/C09FRNPC4/)**
+**Общение: [Telegram Channel](https://t.me/hexletcommunity/5)**
 
 ## Направления:
 
